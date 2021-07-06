@@ -7,3 +7,5 @@ vue add vuetify
 - vue router
 vue add router
 
+- axios 설치
+yarn add axios --save
