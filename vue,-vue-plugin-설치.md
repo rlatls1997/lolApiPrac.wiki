@@ -13,3 +13,7 @@ vue add router
 - axios 설치
 
 yarn add axios --save
+
+- vuex 설치
+
+yarn add vuex
